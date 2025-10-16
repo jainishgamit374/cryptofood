@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: xyz;
+}
+
+html,
+body {
+    Width: 100%;
+    Height: 100%;
+}
+
+.nav-items{
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4vw;
+
+    /* background-image: url(../src/assets/logo.jpg); */
+}
+
+
+
+ul>li{
+    text-decoration: none;
+    cursor: pointer;
+}
